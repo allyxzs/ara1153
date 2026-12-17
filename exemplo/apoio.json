@@ -1,0 +1,28 @@
+{
+  "tasks": [
+    {
+      "title": "Pick up medication",
+      "urgency": 5,
+      "effort": 1,
+      "dueDays": 0
+    },
+    {
+      "title": "Weekly shopping",
+      "urgency": 3,
+      "effort": 2,
+      "dueDays": 2
+    },
+    {
+      "title": "Fix loose handrail",
+      "urgency": 4,
+      "effort": 3,
+      "dueDays": 5
+    },
+    {
+      "title": "Organize photo albums",
+      "urgency": 1,
+      "effort": 2,
+      "dueDays": 20
+    }
+  ]
+}
